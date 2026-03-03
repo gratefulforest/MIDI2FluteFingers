@@ -8,8 +8,8 @@
 
 Features:
 - Do nothing but drag a MIDI file onto the app to generate a complete, printable fingering chart.
-- Automatically transposes notes to fit inside flute range or chooses highest notes during chords, leaving a message.
-- Headers and page numbers keep pages organised for printing.
+- Automatically transposes notes to fit inside flute range or chooses highest notes on chords, leaving a message.
+- Headers and page numbers keep pages organized for printing.
 
 Instructions:
 1. Unzip the windows.zip file under "Releases".
@@ -18,8 +18,8 @@ Instructions:
 
 More Info:
 - Make sure your .midi (sequence of notes) plays one note at a time (since flutes can't play chords).
-- You can edit .midi files in any software of your choice, sheet music software also exports .midi.
+- You can edit .midi files in any software of your choice; sheet music software also exports .midi.
 - Uses the most standard fingering for each note, does not use alternates.
 - Contains no timing information, if your midi has a drum track, that will be included (needs to be removed).
-- Uses standard range of C4 to C7 (doesn't support B foot joint).
+- Uses standard flute range of C4 to C7 (doesn't support B foot joint).
 - Some .midi software label C4 differently, shift up or down until you get minimal transpose marks. MIDI 60 = C4.
